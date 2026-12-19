@@ -32,7 +32,7 @@ Estudante do 3º/último ano da Licenciatura em **Engenharia de Telecomunicaçõ
 
 - 💼 **LinkedIn**: [linkedin.com/in/lucas8126](https://www.linkedin.com/in/lucas8126/)
 - ✉️ **Email**: lucaspereirasantos8126@gmail.com
-- 💬 **Discord**: lucas8126.
+- 💬 **Discord**: 8126lucas
 
 ---
 
